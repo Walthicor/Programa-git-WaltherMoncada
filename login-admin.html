@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Iniciar sesión - La Rivera</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="login-page">
+
+  <div class="login-container">
+    <img src="img/rivera.png" alt="Logo La Rivera" class="logo">
+    <h2>Inicio Sesión Administrador & Cliente</h2>
+    <form onsubmit="return validarLoginAdmin(event)">
+      <label for="correo">Correo Electrónico</label>
+      <input type="email" id="correo" required placeholder="admin@larivera.com" />
+
+      <label for="clave">Contraseña</label>
+      <input type="password" id="clave" required placeholder="********" />
+
+      <button type="submit">Ingresar</button>
+      <p class="olvide"><a href="#">¿Olvidaste tu contraseña?</a></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
